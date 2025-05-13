@@ -1,41 +1,58 @@
-# Money Tracker
+# Money Tracker Wiki
 
-Welcome to Money Tracker, your personal finance management solution.
+[Home](index.md) | [User Guide](user-guide.md) | [Technical Docs](technical-docs.md) | [Development Guide](development-guide.md) | [Deployment Guide](deployment-guide.md) | [FAQ](faq.md)
 
-## Overview
+Welcome to the Money Tracker Wiki! This is your comprehensive guide to understanding, using, and contributing to the Money Tracker application.
 
-Money Tracker is a Flask-based web application designed to help you manage your personal finances effectively. With an intuitive interface and powerful features, you can easily track expenses, monitor income, and gain insights into your spending patterns.
+## Quick Links
 
-## Key Features
+- [User Guide](user-guide.md)
+- [Technical Documentation](technical-docs.md)
+- [Development Guide](development-guide.md)
+- [Deployment Guide](deployment-guide.md)
+- [FAQ](faq.md)
 
-- **Transaction Management**: Record and categorize your expenses and income
-- **Financial Dashboard**: Visualize your financial data with interactive charts
+## About Money Tracker
+
+Money Tracker is a Flask-based web application designed to help users manage their personal finances. It provides tools for tracking expenses, income, and visualizing spending patterns. The application uses MongoDB for data storage and offers a responsive, user-friendly interface built with Bootstrap 5.
+
+### Key Features
+
+- **User Authentication**: Secure login and registration system
+- **Transaction Management**: Track both expenses (debits) and income (credits)
+- **Financial Dashboard**: Visualize spending patterns and financial summaries
 - **Category Management**: Organize transactions with customizable categories
-- **Salary Tracking**: Monitor your income over time
-- **Data Export**: Download your financial data for external analysis
-- **Responsive Design**: Access your finances from any device
+- **Salary Tracking**: Monitor income over time
+- **Data Export**: Download transaction data for external analysis
+- **Responsive Design**: Mobile-friendly interface
 
 ## Getting Started
 
-New to Money Tracker? Here's how to get started:
+New to Money Tracker? Check out these resources:
 
-1. [Create an account](user-guide.md#registration) or log in
-2. [Add your first transaction](user-guide.md#adding-transactions)
-3. [Explore your dashboard](user-guide.md#dashboard-overview)
-4. [Set up categories](user-guide.md#managing-categories) to organize your finances
+1. [Installation Guide](user-guide.md#installation)
+2. [Quick Start Tutorial](user-guide.md#getting-started)
+3. [Dashboard Overview](user-guide.md#dashboard-overview)
 
-## Learn More
+## For Developers
 
-For more detailed information, check out these resources:
+If you're looking to contribute to Money Tracker or understand its architecture:
 
-- [User Guide](user-guide.md) - Complete instructions for using Money Tracker
-- [Technical Documentation](technical-docs.md) - Details about the application architecture
-- [FAQ](faq.md) - Answers to common questions
+1. [Project Structure](development-guide.md#project-structure)
+2. [Adding New Features](development-guide.md#adding-new-features)
+3. [Contributing Guidelines](development-guide.md#contributing)
+
+## Recent Updates
+
+- Initial Wiki creation
+- Comprehensive documentation of features and functionality
+- Technical architecture documentation
+- Deployment guides for Render.com
 
 ## Support
 
-Need help? Check the [FAQ](faq.md) or create an issue in our project repository.
+If you encounter any issues or have questions not covered in this Wiki, please:
 
----
-
-[Return to Wiki Index](index.md)
+1. Check the [FAQ](faq.md) for common questions
+2. Search for similar issues in the project's issue tracker
+3. Create a new issue if your problem hasn't been addressed
